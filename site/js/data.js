@@ -35,7 +35,8 @@ window.GAME_DATA = {
     "Connaît son adresse IP publique par cœur.",
     "Met des alias partout, même pour ls.",
     "Vérifie trois fois avant un rm -rf.",
-    "Documente ses scripts. Vraiment."
+    "Documente ses scripts. Vraiment.",
+        "Ne touche jamais à main sans Pull Request."
   ],
 
   // objets fétiches
